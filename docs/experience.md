@@ -325,8 +325,8 @@ Two additions from reviewing it here, beyond what the originating project report
 ### v0.1.0 — 2026-11-26
 - **Added:** Editor + full-screen teleprompter (play/pause, speed slider saved to localStorage,
   restart, exit); script persisted locally; Pocket Master looks, fonts and icons
-- **Infrastructure:** scaffolded from claude-nocode-netlify-webapp-workflow; Netlify and branch
-  protection still to connect
+- **Infrastructure:** scaffolded from claude-nocode-netlify-webapp-workflow; Netlify site
+  `telepromptit` (https://telepromptit.netlify.app); `main` protected with the `build` check required
 
 ---
 

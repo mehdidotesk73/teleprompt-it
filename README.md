@@ -16,8 +16,8 @@ Built with Vue 3 + TypeScript + Vite (PWA). Styling, themes and icons follow
 
 ## Live site
 
-- Production: https://teleprompt-it.netlify.app (once Netlify is connected)
-- Previews: every pull request gets its own `deploy-preview-<n>--teleprompt-it.netlify.app` link
+- Production: https://telepromptit.netlify.app
+- Previews: every pull request gets its own `deploy-preview-<n>--telepromptit.netlify.app` link
 
 ## Local development
 
