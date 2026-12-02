@@ -95,8 +95,8 @@ whatever they're actually asking about.
 ## Deploys
 
 - **Netlify does both jobs** (`netlify.toml`): pushes to `main` build the **production** site at
-  `https://teleprompt-it.netlify.app`; every other branch/PR gets its own **Deploy Preview**
-  at `deploy-preview-<n>--teleprompt-it.netlify.app`. One host, one build pipeline — nothing
+  `https://telepromptit.netlify.app`; every other branch/PR gets its own **Deploy Preview**
+  at `deploy-preview-<n>--telepromptit.netlify.app`. One host, one build pipeline — nothing
   else to configure for hosting.
 - **`.github/workflows/ci.yml` only runs the build check on PRs** — it doesn't deploy anything. Its
   sole job is the `build` status check the branch ruleset requires (see Build & verify).
